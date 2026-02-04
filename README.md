@@ -25,6 +25,7 @@ Allocates a token for a patient. Handles slot capacity, prioritization, realloca
   "status": "BOOKED",
   "createdAt": "2026-02-04T10:15:30"
 }
+```
 
 ### 2. Cancel Token
 POST /tokens/cancel/{tokenId}
