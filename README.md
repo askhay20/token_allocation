@@ -1,3 +1,6 @@
+# Hospital OPD Scheduling & Token Management System
+A backend system designed to manage outpatient department (OPD) scheduling with dynamic token allocation, prioritization, and real-world operational edge cases.
+
 ## API Design
 
 ### 1. Book Token
